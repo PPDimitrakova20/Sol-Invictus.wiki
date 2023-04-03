@@ -9,3 +9,4 @@ Our goal is to create a game where a roomba discovers amino-acids. This can be d
 | Hristiyan | Petrov| Backend Developer |
 | Maksim | Vasilev | Backend Developer |
 | Miroslav | Shivachev| Designer|
+| Presian | Stefanov | Mentor |
