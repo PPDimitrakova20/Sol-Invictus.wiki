@@ -8,6 +8,7 @@
   - Team
 - [Documentation](#doc)
   - Stages of Production
+  - Doxygen
   - Presentation
   - Block Scheme
 - [How to download](#gettingStarted)
