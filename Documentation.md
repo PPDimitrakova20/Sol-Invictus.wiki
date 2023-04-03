@@ -35,4 +35,4 @@ The template used is from [slidesgo](https://slidesgo.com/theme/biochemical-tech
 ***
 
 ## Block Scheme
-![Block Scheme](https://github.com/codingburgas/2223-educational-traveling-papyrus/blob/main/papyrus/papyrus/resources/Images/Structuture.png)
+![Block Scheme](https://github.com/PPDimitrakova20/Sol-Invictus/blob/main/assets/blockScheme.svg)
